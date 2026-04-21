@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biztonságtudatossági Tréning - Vesly.hu</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            background-color: #f0f2f5;
+            color: #1c1e21;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            padding: 20px;
+        }
+        .container {
+            background-color: #fff;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 8px 24px rgba(0,0,0,0.15);
+            max-width: 700px;
+            width: 100%;
+            text-align: center;
+            border-top: 10px solid #d93025;
+        }
+        h1 { color: #d93025; font-size: 28px; margin-bottom: 10px; }
+        h2 { color: #444; font-weight: 500; margin-top: 0; }
+        .warning-box {
+            background-color: #fff5f5;
+            border-left: 6px solid #d93025;
+            padding: 20px;
+            margin: 25px 0;
+            text-align: left;
+            font-size: 1.05em;
+        }
+        .tips {
+            text-align: left;
+            line-height: 1.7;
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 8px;
+        }
+        h3 { color: #1a73e8; margin-top: 0; border-bottom: 1px solid #ddd; padding-bottom: 10px; }
+        ul { padding-left: 20px; }
+        li { margin-bottom: 12px; }
+        .footer {
+            margin-top: 35px;
+            padding-top: 20px;
+            font-size: 0.85em;
+            color: #5f6368;
+            border-top: 1px solid #eee;
+        }
+        .highlight { font-weight: bold; color: #d93025; }
+        code { background: #eee; padding: 2px 4px; border-radius: 4px; font-family: monospace; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>⚠️ Ennyire egyszerű volt.</h1>
+    <h2>Ez egy Phishing (Adathalász) szimuláció.</h2>
+    
+    <div class="warning-box">
+        <strong>Mi történt éppen?</strong><br>
+        Rákattintottál egy hivatkozásra egy szimulált adathalász e-mailben. Egy éles támadás esetén a <span class="highlight">session tokenjeid, hozzáférési adataid (credentials) vagy a rendszerjogosultságaid</span> abban a pillanatban kompromitálódhattak volna, ahogy erre az oldalra léptél.
+    </div>
+
+    <div class="tips">
+        <h3>Technikai gyanújelek (IT szemmel):</h3>
+        <ul>
+            <li><strong>Header elemzés:</strong> Ne csak a megjelenített nevet nézd! Mindig ellenőrizd a <code>Return-Path</code>, <code>X-Sender</code> és a <code>DKIM/SPF</code> státuszokat a levél fejlécében.</li>
+            <li><strong>URL inspekció:</strong> Hover (egérrel való rámutatás) során vizsgáld meg a tényleges célpontot. Figyelj a "homoglifa" karakterekre (pl. <code>vèsly.hu</code> vs <code>vesly.hu</code>).</li>
+            <li><strong>Sürgető hangvétel:</strong> Az "Azonnali beavatkozás szükséges" vagy "Fiók felfüggesztve" üzenetek célja a kritikus gondolkodás kiiktatása (Social Engineering).</li>
+            <li><strong>OAuth és Token lopás:</strong> Modern phishing esetén nem csak jelszót kérnek; egy rosszindulatú alkalmazás engedélyezésével jelszó nélkül is tartós hozzáférést kaphatnak a fiókodhoz.</li>
+            <li><strong>MFA Fárasztás (Fatigue):</strong> Ha nem te kezdeményeztél belépést, soha ne hagyd jóvá az értesítést, még ha tizedszerre is ugrik fel!</li>
+        </ul>
+    </div>
+
+    <p style="margin-top: 25px;">Az éberséged az első védelmi vonalunk az infrastruktúra védelmében. Köszönjük, hogy segíted a biztonsági kultúránk fejlesztését!</p>
+
+    <div class="footer">
+        Belső Informatikai Biztonsági Csoport &bull; <strong>Vesly.hu 2026</strong>
+    </div>
+</div>
+
+</body>
+</html>
